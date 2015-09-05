@@ -1,5 +1,14 @@
 Welcome to the GeoGame wiki!
 
+This is a python based game that tests your geography knowledge!
+
+Dependencies: Pillow
+
+How to play:
+Run geo-2.py
+The first click zooms and the second click is your guess on the location
+That's it, enjoy! the score is cumulative...
+
 Things to do:
 
 fix the scoring system
